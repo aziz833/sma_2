@@ -1,0 +1,138 @@
+Sujet4 : Projet de Fin d’Études (PFE) 
+Conception et développement d’un système multi-agents 
+intelligent pour l’augmentation des capacités d’un Project 
+Manager IT orienté innovation 
+ 
+Durée : 4 à 6 mois 
+1. Contexte et enjeux 
+Le rôle du Project Manager IT orienté innovation dépasse aujourd’hui la simple 
+planification de projets. Il doit : 
+ 
+Gérer des projets complexes et incertains 
+ 
+Piloter l’innovation (technologique, organisationnelle, sociale) 
+ 
+Coordonner des équipes multidisciplinaires 
+ 
+Anticiper les risques, opportunités et évolutions 
+ 
+Prendre des décisions rapides basées sur de multiples sources d’information 
+Ces missions deviennent difficilement soutenables par un humain seul. 
+Les systèmes multi-agents (SMA) offrent une approche pertinente pour augmenter les 
+capacités cognitives, organisationnelles et décisionnelles du chef de projet. 
+2. Problématique 
+Comment concevoir un système multi-agents intelligent capable d’assister, augmenter et co-
+piloter les missions d’un Project Manager IT chargé de l’innovation, en automatisant 
+l’analyse, la coordination, la prise de décision et l’anticipation ? 
+3. Objectifs généraux 
+Le projet vise à développer un système multi-agents coopératif permettant de : 
+ 
+Assister le Project Manager IT dans ses missions quotidiennes 
+ 
+Automatiser certaines tâches de pilotage et d’analyse 
+ 
+Améliorer la prise de décision en contexte d’innovation 
+ 
+Augmenter la performance, l’anticipation et la créativité du management de projet 
+4. Objectifs spécifiques 
+4.1 Modélisation du rôle du Project Manager IT 
+ 
+Analyse des missions clés (planification, suivi, innovation, communication) 
+ 
+Identification des points de surcharge cognitive 
+ 
+Définition des tâches déléguables à des agents intelligents 
+4.2 Conception du système multi-agents 
+Définition et implémentation d’agents spécialisés, par exemple : 
+ 
+Agent de planification 
+→ Génération et ajustement des plannings, gestion des dépendances 
+ 
+Agent de suivi & KPI 
+→ Analyse de l’avancement, alertes, tableaux de bord 
+ 
+Agent d’innovation & veille 
+→ Veille technologique, détection d’opportunités innovantes 
+ 
+Agent de risques 
+→ Identification, évaluation et anticipation des risques 
+ 
+Agent de communication 
+→ Synthèse d’informations, reporting automatique 
+ 
+Agent de décision 
+→ Recommandation d’actions basées sur données et règles 
+4.3 Coopération et coordination des agents 
+ 
+Protocoles de communication inter-agents 
+ 
+Négociation et collaboration 
+ 
+Résolution de conflits 
+ 
+Coordination autour d’objectifs communs 
+4.4 Interaction humain – système 
+ 
+Interface Project Manager ↔ système multi-agents 
+ 
+Explicabilité des décisions proposées 
+ 
+Possibilité de supervision et de contrôle humain 
+ 
+Approche “Human-in-the-loop” 
+4.5 Intelligence et apprentissage 
+ 
+Règles expertes et/ou Machine Learning 
+ 
+Apprentissage à partir des projets passés 
+ 
+Adaptation du comportement des agents 
+ 
+Amélioration continue du système 
+5. Solution attendue 
+5.1 Architecture globale 
+ 
+Interface Web (ou Desktop) 
+ 
+Moteur de système multi-agents 
+ 
+Base de connaissances projets 
+ 
+Module d’analyse et de décision 
+ 
+Tableau de bord Project Manager 
+5.2 Fonctionnalités clés 
+ 
+Création et suivi de projets innovants 
+ 
+Assistance à la planification et priorisation 
+ 
+Alertes intelligentes 
+ 
+Recommandations stratégiques 
+ 
+Historique et capitalisation des connaissances 
+6. Méthodologie de travail 
+ 
+Analyse métier et fonctionnelle 
+ 
+Modélisation UML / Agent-based modeling 
+ 
+Développement itératif (Agile) 
+ 
+Expérimentations et scénarios de test 
+ 
+Évaluation des apports du système multi-agents 
+7. Livrables attendus 
+ 
+Analyse du rôle du Project Manager IT 
+ 
+Modèle conceptuel du système multi-agents 
+ 
+Implémentation fonctionnelle du système 
+ 
+Scénarios d’usage et cas d’étude 
+ 
+Documentation technique et fonctionnelle 
+ 
+Rapport PFE et soutenance 
